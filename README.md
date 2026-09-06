@@ -1,5 +1,4 @@
 # 💫 About Me:
-I'm currently working on DSA <br>I'm currently learning machine learning and web development
 
 
 ## 🌐 Socials:
